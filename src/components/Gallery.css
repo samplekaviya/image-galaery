@@ -1,0 +1,59 @@
+:root {
+  --ink: #1f2421;
+  --paper: #f6f3ec;
+  --moss: #3f5d4a;
+  --moss-light: #6b8a76;
+  --clay: #b5562f;
+  --line: rgba(31, 36, 33, 0.12);
+}
+
+.gallery-section {
+  background: var(--paper);
+  padding: 48px 24px 64px;
+  color: var(--ink);
+  min-height: 100%;
+}
+
+.gallery-header {
+  max-width: 1080px;
+  margin: 0 auto 36px;
+  text-align: left;
+}
+
+.gallery-eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--clay);
+  margin-bottom: 10px;
+}
+
+.gallery-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 700;
+  margin: 0 0 8px;
+  letter-spacing: -0.01em;
+}
+
+.gallery-subtitle {
+  font-size: 15px;
+  color: var(--moss-light);
+  margin: 0;
+}
+
+.gallery-grid {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+@media (max-width: 640px) {
+  .gallery-section {
+    padding: 32px 16px 48px;
+  }
+}
